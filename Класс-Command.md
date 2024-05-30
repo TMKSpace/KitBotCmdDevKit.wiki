@@ -47,4 +47,4 @@ export default class ExamplePingCommand extends Command {
   }
 }```
 
-В целом, это всё что нужно знать для создания простых команд. А теперь удачи в создании команд с KitBotCmdDevKit!
+* В целом, это всё что нужно знать для создания простых команд. А теперь удачи в создании команд с KitBotCmdDevKit!
