@@ -45,6 +45,6 @@ export default class ExamplePingCommand extends Command {
     interaction.reply("Pong! Current websocket ping: "+client.ws.ping)
     // interaction - это прикол из discord.js. Для подробностей, копайтесь в нём сами или в гайде discord.js (https://discordjs.guide)
   }
-}```
-
+}
+```
 * В целом, это всё что нужно знать для создания простых команд. А теперь удачи в создании команд с KitBotCmdDevKit!
